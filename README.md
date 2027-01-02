@@ -3,13 +3,7 @@
   <p><b>IT Engineering Undergrad & Full-Stack Builder</b> · Building web apps, security-minded backends, and AI tools.</p>
 
   <p>
-    <a href="https://larpethon-devpost.vercel.app/">
-      <img src="https://img.shields.io/badge/Live_Demo-Larpethon-2563EB?style=flat-square" alt="Larpethon Live Demo" />
-    </a>
-    <a href="https://learnloop-ai-smoky.vercel.app">
-      <img src="https://img.shields.io/badge/Live_Demo-LearnLoop_AI-0D9488?style=flat-square" alt="LearnLoop AI Live Demo" />
-    </a>
-    <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE">
+    <a href="https://www.linkedin.com/in/parthl001">
       <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
     </a>
     <a href="mailto:parth.lokhande001@gmail.com">
